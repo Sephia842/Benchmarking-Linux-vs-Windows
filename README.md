@@ -21,7 +21,7 @@ Linux dan Windows memiliki arsitektur dan manajemen sumber daya yang berbeda, se
 ## Lingkungan Uji
 | Item | Linux | Windows |
 |---|---|---|
-| OS / Versi | Ubuntu 22.04 | Windows 11 |
+| OS / Versi | Ubuntu 24.04 | Windows 11 |
 | Mode | Virtual Machine | Virtual Machine |
 | CPU / RAM / Disk | Disamakan | Disamakan |
 
