@@ -1,0 +1,6 @@
+os,uji,ulangan,hasil
+ubuntu,sysbench_memory_write,1,5179.39
+ubuntu,sysbench_memory_write,2,5267.05
+ubuntu,sysbench_memory_write,3,5739.52
+ubuntu,sysbench_memory_write,4,5454.19
+ubuntu,sysbench_memory_write,5,5790.67
