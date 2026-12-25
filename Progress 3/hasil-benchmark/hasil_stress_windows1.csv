@@ -1,0 +1,11 @@
+os,jenis,worker,alokasi_memori,ulangan,operasi,operasi_per_detik,waktu_detik,metode
+windows,cpu,2,0,1,1213274039,19900952.5,60.97,python_multiprocessing
+windows,ram,1,1GB,1,214016,3564.28,60.04,python
+windows,cpu,2,0,2,1267195240,20616531.29,61.47,python_multiprocessing
+windows,ram,1,1GB,2,256000,4264.24,60.03,python
+windows,cpu,2,0,3,1273062809,21023990.9,60.55,python_multiprocessing
+windows,ram,1,1GB,3,274432,4572.04,60.02,python
+windows,cpu,2,0,4,1288022629,21230432.8,60.67,python_multiprocessing
+windows,ram,1,1GB,4,282624,4709.38,60.01,python
+windows,cpu,2,0,5,1261449895,20786497.61,60.69,python_multiprocessing
+windows,ram,1,1GB,5,344064,5725.3,60.1,python

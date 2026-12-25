@@ -1,0 +1,11 @@
+os,jenis,worker,alokasi_memori,ulangan,bogo_ops,waktu_nyata_detik,usr_detik,sys_detik,bogo_ops_per_detik_nyata,bogo_ops_per_detik_usr_sys,status
+ubuntu,cpu,2,0,1,121043,64.39,68.38,15.54,1879.98,1442.49,passed
+ubuntu,ram,1,1G,1,4896466,63.41,31.68,31.68,77220.26,77286.43,passed
+ubuntu,cpu,2,0,2,204145,71.50,125.21,16.23,2855.25,1443.31,passed
+ubuntu,ram,1,1G,2,4470374,60.37,10.79,37.33,74051.43,92899.33,passed
+ubuntu,cpu,2,0,3,325027,117.47,205.76,28.46,2766.89,1387.68,passed
+ubuntu,ram,1,1G,3,4315163,61.38,8.41,40.68,70302.10,87894.89,passed
+ubuntu,cpu,2,0,4,171191,60.08,100.71,17.73,2849.54,1445.39,passed
+ubuntu,ram,1,1G,4,5713457,64.06,39.76,24.30,89191.92,89195.92,passed
+ubuntu,cpu,2,0,5,183158,66.02,108.16,21.89,2774.26,1408.39,passed
+ubuntu,ram,1,1G,5,6040288,67.60,50.53,16.98,89349.67,89473.46,passed
