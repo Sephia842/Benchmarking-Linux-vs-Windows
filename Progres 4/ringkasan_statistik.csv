@@ -1,0 +1,24 @@
+komponen,uji,os,n,rata2,sd,cv_persen,satuan,p_value
+disk,seq_read,ubuntu,5.0,836.47,94.98,11.36,MiB/s,
+disk,seq_read,windows,5.0,259.15,15.33,5.92,MiB/s,
+disk,seq_read,p (Welch) Ubuntu vs Windows,,,,,,0.0001
+disk,seq_write,ubuntu,5.0,736.92,55.95,7.59,MiB/s,
+disk,seq_write,windows,5.0,289.1,4.65,1.61,MiB/s,
+disk,seq_write,p (Welch) Ubuntu vs Windows,,,,,,0.0001
+disk,rand_read_4k,ubuntu,5.0,14.08,0.59,4.18,MiB/s,
+disk,rand_read_4k,windows,5.0,10.76,0.96,8.88,MiB/s,
+disk,rand_read_4k,p (Welch) Ubuntu vs Windows,,,,,,0.0004
+disk,rand_write_4k,ubuntu,5.0,15.34,1.67,10.91,MiB/s,
+disk,rand_write_4k,windows,5.0,17.64,0.76,4.29,MiB/s,
+disk,rand_write_4k,p (Welch) Ubuntu vs Windows,,,,,,0.034
+ram,python_memcpy,ubuntu,5.0,10291.75,572.3,5.56,MiB/s,
+ram,python_memcpy,windows,5.0,7951.19,808.12,10.16,MiB/s,
+ram,python_memcpy,p (Welch) Ubuntu vs Windows,,,,,,0.001
+stress_cpu,waktu_nyata,ubuntu,5.0,75.89,23.6,31.1,detik,
+stress_cpu,bogo_ops_usr_sys,ubuntu,5.0,1425.45,26.1,1.83,bogo ops/s,
+stress_cpu,waktu,windows,5.0,60.87,0.37,0.61,detik,
+stress_cpu,operasi_per_detik,windows,5.0,20711681.02,509551.91,2.46,operasi/s,
+stress_ram,waktu_nyata,ubuntu,5.0,63.36,2.8,4.42,detik,
+stress_ram,bogo_ops_usr_sys,ubuntu,5.0,87350.01,5922.08,6.78,bogo ops/s,
+stress_ram,waktu,windows,5.0,60.04,0.04,0.06,detik,
+stress_ram,operasi_per_detik,windows,5.0,4567.05,784.07,17.17,operasi/s,
